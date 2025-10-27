@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Modern Web Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">WebStudio</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><button id="themeToggle" class="btn" style="background: transparent; border: 1px solid white;">🌙 Dark Mode</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <section class="hero">
+                <h1>Get In Touch</h1>
+                <p>Ready to start your project? We'd love to hear from you!</p>
+            </section>
+
+            <div class="features">
+                <!-- Contact Form -->
+                <div class="feature-card" style="grid-column: span 2;">
+                    <h2>Send us a Message</h2>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="feature-card">
+                    <h2>Contact Information</h2>
+                    <div style="margin-top: 2rem;">
+                        <h3>📍 Address</h3>
+                        <p>123 Web Street<br>Digital City, DC 10101</p>
+                        
+                        <h3 style="margin-top: 1.5rem;">📞 Phone</h3>
+                        <p>+1 (555) 123-4567</p>
+                        
+                        <h3 style="margin-top: 1.5rem;">✉️ Email</h3>
+                        <p>hello@webstudio.com</p>
+                        
+                        <h3 style="margin-top: 1.5rem;">🕒 Business Hours</h3>
+                        <p>Monday - Friday: 9AM - 6PM<br>Saturday: 10AM - 4PM</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Map Placeholder -->
+            <section class="interactive-demo">
+                <h2>Find Us Here</h2>
+                <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); height: 300px; border-radius: 10px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.2rem;">
+                    🗺️ Interactive Map Would Go Here
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 Modern Web Studio. Built with Firebase & VS Code.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
